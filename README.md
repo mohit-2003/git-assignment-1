@@ -1,4 +1,4 @@
-This is change from conflict branch.
+This line was changed from CONFLICT branch.
 
 ## New Section
 
