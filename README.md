@@ -1,4 +1,4 @@
-This is change from master branch.
+This line was changed from Master branch.
 
 ## New Section
 
