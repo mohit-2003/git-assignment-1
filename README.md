@@ -1,4 +1,4 @@
-This is change from master branch.
+This is change from conflict branch.
 
 ## New Section
 
